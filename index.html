@@ -237,10 +237,36 @@ footer .wrap{padding-block:var(--s5);display:flex;flex-wrap:wrap;justify-content
     <div class="wrap">
       <div class="sec-head">
         <h2 class="sec">Selected work</h2>
-        <p>Selected work across applied AI, enterprise integrations, backend systems and infrastructure — including active builds with public roadmaps.</p>
+        <p>Selected work across infrastructure, applied AI, enterprise integrations and backend systems — including active builds with public roadmaps.</p>
       </div>
 
       <div class="projects">
+        <article class="proj">
+          <div class="meta">
+            <span class="kind">Pinned build · DevOps &amp; infrastructure capstone · Live</span>
+            <span class="proof">8 CI quality gates<small>Live demo · 14 tests · lint, IaC &amp; security checks on every push</small></span>
+          </div>
+          <div>
+            <h3>OpsPulse — IT Asset Inventory &amp; Infrastructure Monitoring</h3>
+            <p>A self-hosted platform that tracks servers, workstations and network gear, health-checks their services every minute, opens incidents on failure and resolves them on recovery — built and operated end to end like a production service, from infrastructure code to runbooks.</p>
+            <ul class="points">
+              <li>FastAPI + PostgreSQL service with an interactive dashboard: on-demand checks, 24-hour uptime and latency history, incident acknowledgement, searchable inventory; public demo mode blocks SSRF to private and cloud-metadata addresses</li>
+              <li>7-container Docker Compose stack behind Nginx (rate limiting, security headers) with Prometheus, Alertmanager, Grafana dashboards-as-code and node-exporter; Kubernetes manifests with HPA, PodDisruptionBudget and NetworkPolicy</li>
+              <li>GitHub Actions pipeline: tests, ShellCheck, terraform validate, ansible-lint, kubeconform and a Trivy CVE gate; CD pipeline built to provision AWS with Terraform and configure it with hardening Ansible roles via OIDC (no stored keys)</li>
+              <li>Bash and PowerShell admin tooling (backups with checksums and S3 offsite copies, Linux audit, Active Directory onboarding) plus incident, DR (RPO 24 h / RTO 30 min) and onboarding runbooks</li>
+            </ul>
+            <ul class="tags">
+              <li>Terraform</li><li>Ansible</li><li>AWS</li><li>Docker</li><li>Kubernetes</li><li>GitHub Actions</li><li>Prometheus</li><li>Grafana</li><li>Nginx</li><li>PostgreSQL</li><li>Bash</li><li>PowerShell</li>
+            </ul>
+            <div class="links">
+              <a href="https://opspulse-demo.onrender.com" target="_blank" rel="noopener">Live demo</a>
+              <a href="https://github.com/mrchandrabhan/OpsPulse" target="_blank" rel="noopener">Code</a>
+              <a href="https://github.com/mrchandrabhan/OpsPulse/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a>
+              <a href="https://github.com/mrchandrabhan/OpsPulse/tree/main/docs/runbooks" target="_blank" rel="noopener">Runbooks</a>
+            </div>
+          </div>
+        </article>
+
         <article class="proj">
           <div class="meta">
             <span class="kind">Pinned build · Local-first enterprise workspace</span>
@@ -435,9 +461,9 @@ footer .wrap{padding-block:var(--s5);display:flex;flex-wrap:wrap;justify-content
         <p>What I reach for, grouped by the job it does.</p>
       </div>
       <div class="skills">
-        <div><h3>Cloud &amp; IaC</h3><p>Azure, Terraform, Ansible, Azure Monitor</p></div>
-        <div><h3>Containers &amp; delivery</h3><p>Docker, Kubernetes, Jenkins CI/CD, Git</p></div>
-        <div><h3>Systems &amp; data</h3><p>Linux administration, Kafka, PostgreSQL, IoT data pipelines</p></div>
+        <div><h3>Cloud &amp; IaC</h3><p>Azure, AWS, Terraform, Ansible, CloudFormation, Azure Monitor</p></div>
+        <div><h3>Containers &amp; delivery</h3><p>Docker, Kubernetes, Jenkins CI/CD, GitHub Actions, Nginx, Git</p></div>
+        <div><h3>Systems &amp; data</h3><p>Linux administration, Bash, PowerShell &amp; Active Directory, Prometheus, Grafana, Kafka, PostgreSQL, IoT data pipelines</p></div>
         <div><h3>Applied AI</h3><p>Local-first RAG, LangGraph, CrewAI, hybrid retrieval, agent evaluation, scikit-learn, SHAP</p></div>
         <div><h3>Web</h3><p>React, TypeScript, Next.js, Vite, Tailwind CSS, Django REST Framework</p></div>
         <div><h3>Also</h3><p>GIS with ArcGIS Pro, Google Analytics, CRM and marketing tooling</p></div>
