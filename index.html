@@ -269,6 +269,29 @@ footer .wrap{padding-block:var(--s5);display:flex;flex-wrap:wrap;justify-content
 
         <article class="proj">
           <div class="meta">
+            <span class="kind">Backend · C# and .NET 10</span>
+            <span class="proof">28 tests passing<small>Unit tests, plus integration tests on SQL Server and RabbitMQ in CI</small></span>
+          </div>
+          <div>
+            <h3>GateWatch — Building Access Monitoring</h3>
+            <p>Door controllers send badge reads over REST or gRPC, a background worker checks each one against alert rules, and a dashboard shows the alerts. All doors, badges and events are simulated.</p>
+            <ul class="points">
+              <li>ASP.NET Core API that validates each read, publishes it to RabbitMQ and answers right away</li>
+              <li>.NET worker with four rules: disabled badges, repeated refusals, use at two sites too close in time, and after-hours entry to restricted doors</li>
+              <li>SQL Server through EF Core, with covering and filtered indexes; repeated messages are stored once and failed ones go to a dead-letter queue</li>
+            </ul>
+            <ul class="tags">
+              <li>C#</li><li>.NET 10</li><li>ASP.NET Core</li><li>EF Core</li><li>SQL Server</li><li>RabbitMQ</li><li>gRPC</li><li>xUnit</li><li>Docker Compose</li><li>GitHub Actions</li>
+            </ul>
+            <div class="links">
+              <a href="https://github.com/mrchandrabhan/GateWatch" target="_blank" rel="noopener">Code</a>
+              <a href="https://github.com/mrchandrabhan/GateWatch/blob/main/docs/DESIGN.md" target="_blank" rel="noopener">Design notes</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="meta">
             <span class="kind">Pinned build · Local-first enterprise workspace</span>
             <span class="proof">4 services in Compose<small>CI green · backend, frontend &amp; Compose checks</small></span>
           </div>
@@ -463,6 +486,7 @@ footer .wrap{padding-block:var(--s5);display:flex;flex-wrap:wrap;justify-content
       <div class="skills">
         <div><h3>Cloud &amp; IaC</h3><p>Azure, AWS, Terraform, Ansible, CloudFormation, Azure Monitor</p></div>
         <div><h3>Containers &amp; delivery</h3><p>Docker, Kubernetes, Jenkins CI/CD, GitHub Actions, Nginx, Git</p></div>
+        <div><h3>Backend</h3><p>C#, .NET, ASP.NET Core, EF Core, SQL Server, RabbitMQ, gRPC, Python, FastAPI</p></div>
         <div><h3>Systems &amp; data</h3><p>Linux administration, Bash, PowerShell &amp; Active Directory, Prometheus, Grafana, Kafka, PostgreSQL, IoT data pipelines</p></div>
         <div><h3>Applied AI</h3><p>Local-first RAG, LangGraph, CrewAI, hybrid retrieval, agent evaluation, scikit-learn, SHAP</p></div>
         <div><h3>Web</h3><p>React, TypeScript, Next.js, Vite, Tailwind CSS, Django REST Framework</p></div>
